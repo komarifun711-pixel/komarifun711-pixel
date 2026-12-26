@@ -42,6 +42,22 @@
 - **技術**: C++、DxLib
 - **主な変更**: [リザルト画面](https://github.com/FUN-Hardware/TaikoFUN/pull/16)、[自動デモ](https://github.com/FUN-Hardware/TaikoFUN/pull/17)、[選曲画面](https://github.com/FUN-Hardware/TaikoFUN/pull/18)
 
+### [扇風琴](https://github.com/komarifun711-pixel/fan-harp)
+
+<img src="https://raw.githubusercontent.com/komarifun711-pixel/fan-harp/main/images/disc_on_fan.jpg" width="480" alt="穴の空いた MDF の円盤を扇風機の軸に取り付けたところ">
+
+扇風機を電子楽器にした「扇風琴」。穴の空いた円盤を回し、光の明滅を音に変える。
+
+- **担当**: 企画、設計、円盤のデータ、回路、加工
+- **技術**: CdS 光センサー、LM386 アンプ、レーザーカット、PT2399
+
+### [Tapo C200 をローカルで動かす](https://github.com/komarifun711-pixel/tapo-local)
+
+自分のネットワークカメラをクラウドから切り離し、手の動きでローカル操作した個人のセキュリティ学習の記録。
+
+- **担当**: すべて
+- **技術**: UART シリアル、Python、MediaPipe（手の認識）
+
 ---
 
 設計の検討とプログラムの作成には、生成AIも使っています。
