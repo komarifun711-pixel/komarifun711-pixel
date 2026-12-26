@@ -25,6 +25,15 @@
 - **技術**: ESP32-S3、サーボ、3D プリント
 - **主な変更**: [サーボの変更](https://github.com/p2hacks2026/pre-05/pull/28)、[位置と速さの調整・取り付け部品](https://github.com/p2hacks2026/pre-05/pull/36)
 
+### [Dream In](https://github.com/komarifun711-pixel/dream-in)
+
+<img src="https://raw.githubusercontent.com/komarifun711-pixel/dream-in/main/images/pudding.gif" width="480" alt="フェルトでできた大きなプリンを、人がつついて驚き、少しずつ食べていく">
+
+床に寝転がって見上げると、布に映った夢の世界に自分がいる、投影のインスタレーション。
+
+- **担当**: 企画、映像、プログラム、マイク、説明動画
+- **技術**: TouchDesigner、Python、GLSL、XIAO ESP32C6、人物の切り抜き、音声認識
+
 ### [TaikoFUN](https://github.com/FUN-Hardware/TaikoFUN)
 
 チームで作っている太鼓のリズムゲーム。
