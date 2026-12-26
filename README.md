@@ -34,12 +34,15 @@
 - **担当**: 企画、映像、プログラム、マイク、説明動画
 - **技術**: TouchDesigner、Python、GLSL、XIAO ESP32C6、人物の切り抜き、音声認識
 
-### [TaikoFUN](https://github.com/FUN-Hardware/TaikoFUN)
+### [TaikoFUN](https://github.com/komarifun711-pixel/taikofun-design)
 
-チームで作っている太鼓のリズムゲーム。
+<img src="https://raw.githubusercontent.com/komarifun711-pixel/taikofun-design/main/images/play.gif" width="480" alt="青い背景の上を黄色や赤の図形が流れ、手前のレーンを赤と青の音符が進む">
 
-- **担当**: 画面の素材と演出、リザルト画面、自動デモ、選曲画面
+チームで作っている太鼓のリズムゲーム。ポスターをパーツに分けて、演奏中の背景として動かしている。
+
+- **担当**: ポスター、画面の素材と演出、リザルト画面、自動デモ、選曲画面
 - **技術**: C++、DxLib
+- [チームのリポジトリ](https://github.com/FUN-Hardware/TaikoFUN)
 - **主な変更**: [リザルト画面](https://github.com/FUN-Hardware/TaikoFUN/pull/16)、[自動デモ](https://github.com/FUN-Hardware/TaikoFUN/pull/17)、[選曲画面](https://github.com/FUN-Hardware/TaikoFUN/pull/18)
 
 ### [扇風琴](https://github.com/komarifun711-pixel/fan-harp)
